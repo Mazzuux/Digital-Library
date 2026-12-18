@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Authors - BookNest</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+
+            <div class="logo">
+                BookNest
+                <div class="tagline">Your Digital Library</div>
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search books, authors...">
+                <button>Search</button>
+            </div>
+
+            <div class="account-section">
+                <div class="account-links">
+                    <a href="#">Sign In</a>
+                    <a href="#" class="register-btn">Register</a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="authors.html">Authors</a>
+            <a href="reading-lists.html">Reading Lists</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+    </nav>
+    <section class="authors-hero">
+
+        <div class="authors-hero-content">
+
+            <h1>Discover Amazing Authors</h1>
+
+            <p>
+                Meet the writers behind your favorite books.
+                Explore their stories, ideas, and contributions
+                to the world of literature.
+            </p>
+
+        </div>
+
+    </section>
+    <section class="authors-list">
+
+        <h2>Popular Authors</h2>
+
+        <p class="section-description">
+            Explore the writers whose books inspire readers around the world.
+        </p>
+
+        <div class="authors-container">
+
+            <div class="author-card">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRV9nII_MU0ero3JxZljuKKUL0BVJR59_dIKhqNnwQ1IIZIp5lp4-qX_r5ExEoO4Okvza_-bf4Dpy13tr40nP9aSrT3O2owWfZ5rrSSnsMsIqzik5OTbRX4Oi4SB0DWNcMU-V7ptLcrJx9p&s=19"
+                    alt="William Shakespeare">
+                <h3>William Shakespeare</h3>
+                <p>English playwright and poet known for his famous plays and sonnets.</p>
+            </div>
+
+            <div class="author-card">
+                <img src="data:image/webp;base64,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"
+                    alt="Jane Austen">
+                <h3>Jane Austen</h3>
+                <p>English novelist known for her stories about society and relationships.</p>
+            </div>
+
+            <div class="author-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxzGokfDW2JmMxrDOZQ8EQm1OvZncbO8zA5xbqUP72dg&s=10"
+                    alt="Charles Dickens">
+                <h3>Charles Dickens</h3>
+                <p>English writer famous for novels about society and everyday life.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="author-books">
+
+        <h2>Famous Books by Great Authors</h2>
+
+        <p class="section-description">
+            Discover some well-known books and the writers behind them.
+        </p>
+
+        <div class="author-books-container">
+
+            <div class="author-book-card">
+                <h3>Pride and Prejudice</h3>
+                <p>Author: Jane Austen</p>
+            </div>
+
+            <div class="author-book-card">
+                <h3>Oliver Twist</h3>
+                <p>Author: Charles Dickens</p>
+            </div>
+
+            <div class="author-book-card">
+                <h3>Hamlet</h3>
+                <p>Author: William Shakespeare</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="author-search">
+
+        <h2>Find Your Favorite Author</h2>
+
+        <p>
+            Search for your favorite writer and discover their work.
+        </p>
+
+        <div class="author-search-box">
+            <input type="text" placeholder="Enter author name">
+            <button>Search Author</button>
+        </div>
+
+    </section>
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <h2>BookNest</h2>
+                <p>
+                    Your digital library for discovering books,
+                    exploring knowledge, and enjoying reading.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="subjects.html">Subjects</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@booknest.com</p>
+                <p>Website: www.booknest.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 BookNest. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>
